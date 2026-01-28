@@ -1,0 +1,159 @@
+.reservation-section {
+    padding: 120px 20px;
+    background-color: var(--bg-secondary);
+    display: flex;
+    justify-content: center;
+}
+
+.reservation-container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.reservation-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.reservation-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    padding: 60px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.steps-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.step-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--border-color);
+    transition: background-color 0.3s ease;
+}
+
+.step-dot.active {
+    background-color: var(--accent-primary);
+}
+
+.step-subtitle {
+    display: block;
+    font-family: var(--font-body);
+    color: var(--accent-primary);
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.step-title {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    color: var(--text-primary);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.step-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.guest-selector .guest-controls {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    font-family: var(--font-heading);
+    font-size: 24px;
+}
+
+.guest-controls button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.guest-controls button:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+.lumiere-input {
+    width: 100%;
+    max-width: 400px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 16px 0;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    margin-bottom: 24px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.lumiere-input:focus {
+    border-color: var(--accent-primary);
+}
+
+.time-slots {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.time-slot {
+    padding: 12px 24px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.time-slot:hover,
+.time-slot.selected {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+.step-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.text-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+}
+
+.text-btn:hover {
+    color: var(--text-primary);
+}

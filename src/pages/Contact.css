@@ -1,0 +1,64 @@
+.contact-header {
+    text-align: center;
+    padding: 6rem 0 3rem;
+}
+
+.contact-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #fff;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto 6rem;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+@media (min-width: 900px) {
+    .contact-container {
+        flex-direction: row;
+    }
+}
+
+.contact-info {
+    flex: 1;
+    background: #111;
+    padding: 3rem;
+    border: 1px solid #222;
+}
+
+.contact-info h2 {
+    color: #d4af37;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+.contact-info h2:first-child {
+    margin-top: 0;
+}
+
+.contact-info p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.contact-map {
+    flex: 1;
+    min-height: 400px;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+}
+
+.map-placeholder {
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

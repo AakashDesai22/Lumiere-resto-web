@@ -1,0 +1,97 @@
+.page-wrapper {
+    background-color: #050505;
+    min-height: 100vh;
+    color: #fff;
+    padding-top: 80px;
+    /* Space for fixed nav */
+}
+
+.reservation-page-content {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.reservation-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.reservation-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #d4af37;
+    margin-bottom: 0.5rem;
+}
+
+.reservation-header p {
+    color: #aaa;
+    letter-spacing: 1px;
+}
+
+.reservation-form {
+    background: #111;
+    padding: 3rem;
+    border: 1px solid #222;
+    border-radius: 4px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    margin-bottom: 0.5rem;
+    color: #888;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input,
+select,
+textarea {
+    background: #0a0a0a;
+    border: 1px solid #333;
+    padding: 1rem;
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #d4af37;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1.2rem;
+    background: #d4af37;
+    border: none;
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 1rem;
+}
+
+.submit-btn:hover {
+    background: #b5952f;
+}
